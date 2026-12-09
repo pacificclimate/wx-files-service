@@ -1,5 +1,11 @@
 # News / Release Notes
 
+## 1.3.0
+
+*2026-Dec-09*
+
+- [Support indexing scenario-specific CMIP6 summary files](https://github.com/pacificclimate/wx-files-service/pull/40)
+
 ## 1.2.1
 
 *2026-Oct-29*
